@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Poções de Hogwarts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🧙‍♂️ Poções de Hogwarts</h1>
+
+<section>
+  <h2>Cadastrar Poção</h2>
+
+  <form id="form-pocao">
+    <input type="text" id="nome" placeholder="Nome" required>
+    <input type="text" id="efeito" placeholder="Efeito" required>
+
+    <select id="dificuldade" required>
+      <option value="">Dificuldade</option>
+      <option value="Fácil">Fácil</option>
+      <option value="Média">Média</option>
+      <option value="Difícil">Difícil</option>
+      <option value="Avançada">Avançada</option>
+    </select>
+
+    <input type="number" id="preco" placeholder="Preço" required>
+    <input type="text" id="ingrediente" placeholder="Ingrediente principal" required>
+
+    <button type="submit">Cadastrar</button>
+  </form>
+</section>
+
+<section>
+  <h2>Filtro</h2>
+
+  <select id="filtro">
+    <option value="">Todas</option>
+    <option value="Fácil">Fácil</option>
+    <option value="Média">Média</option>
+    <option value="Difícil">Difícil</option>
+    <option value="Avançada">Avançada</option>
+  </select>
+
+  <button onclick="filtrar()">Filtrar</button>
+  <button onclick="listar()">Listar tudo</button>
+</section>
+
+<section>
+  <h2>Buscar por ID</h2>
+
+  <input type="number" id="idBusca" placeholder="ID">
+  <button onclick="buscar()">Buscar</button>
+
+  <p id="mensagem"></p>
+</section>
+
+<section>
+  <h2>Lista</h2>
+  <div id="lista"></div>
+</section>
+
+<script src="script.js"></script>
+<link rel="stylesheet" href="styles.css">
+</body>
+</html>
